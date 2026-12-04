@@ -39,16 +39,16 @@ layers:
   - {t: '-', s: _}
   WM:
   - {t: close, h: ⌥Q}
-  - {t: wall, h: ⌥W}
+  - ''
   - {t: split, h: ⌥E}
-  - {t: rotate, h: ⌥R}
+  - ''
   - {t: float, h: ⌥T}
-  - {t: mirror y, h: ⌥Y}
+  - ''
   - ''
   - {t: inbox, h: ⌥I}
-  - {t: present, h: ⌥O}
+  - ''
   - {t: stack ←, h: ⌥P}
-  - {t: hud, h: ⇧ agents}
+  - ''
   - {t: slack, h: ⇧ shot}
   - {t: palette, h: ⌃ resize}
   - {t: zoom, h: ⇧ swap/send}
@@ -57,9 +57,9 @@ layers:
   - {t: focus ↓, h: ⌥J}
   - {t: focus ↑, h: ⌥K}
   - {t: focus →, h: ⌥L}
-  - {t: balance, h: ⇧⌥0}
-  - {t: resize mode, h: ⌥Z}
-  - {t: mirror x, h: ⌥X}
+  - ''
+  - ''
+  - ''
   - boot
   - studio
   - {t: browser, h: ⌥B}
@@ -72,7 +72,7 @@ layers:
   - {type: held}
   - {t: display, h: ⌥Tab}
   - {t: terminal, h: ⌥Ret}
-  - {t: scratch, h: ⇧ notes}
+  - ''
   - {t: bsp/stack, h: ⌥Space}
   Nav:
   - ''
