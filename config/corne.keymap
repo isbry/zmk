@@ -10,9 +10,9 @@
 
 #define DEFAULT 0
 #define WM      1
-#define NAV     2
+#define NUM     2
 #define SYM     3
-#define NUM     4
+#define MEDIA   4
 
 #define LEFT_KEYS   0 1 2 3 4 10 11 12 13 14 20 21 22 23 24
 #define RIGHT_KEYS  5 6 7 8 9 15 16 17 18 19 25 26 27 28 29
@@ -48,14 +48,6 @@
       bindings = <&kp>, <&kp>;
     };
 
-    wmod: wm_modifier {
-      compatible = "zmk,behavior-hold-tap";
-      #binding-cells = <2>;
-      flavor = "hold-preferred";
-      tapping-term-ms = <200>;
-      bindings = <&kp>, <&kp>;
-    };
-
     thumb: thumb_layer_tap {
       compatible = "zmk,behavior-hold-tap";
       #binding-cells = <2>;
@@ -85,27 +77,27 @@
         &kp Q          &kp W          &kp E           &kp R           &kp T            &kp Y           &kp U           &kp I           &kp O          &kp P
         &hml LGUI A    &hml LALT S    &hml LCTRL D    &hml LSHIFT F   &kp G            &kp H           &hmr RSHIFT J   &hmr RCTRL K    &hmr RALT L    &hmr RGUI SEMI
         &kp Z          &kp X          &kp C           &kp V           &kp B            &kp N           &kp M           &kp COMMA       &kp DOT        &kp FSLH
-                                      &kp ESC         &space_wm WM SPACE &thumb NAV TAB &thumb SYM RET &thumb NUM BSPC &kp MINUS
+                                      &kp ESC         &space_wm WM SPACE &thumb NUM TAB &thumb SYM RET &thumb MEDIA BSPC &kp MINUS
       >;
     };
 
     wm_layer {
       display-name = "WM";
       bindings = <
-        &kp LA(Q)      &none          &kp LA(E)       &none           &kp LA(T)        &none           &none           &kp LA(I)       &none          &kp LA(P)
-        &none          &kp LA(S)      &wmod LCTRL LA(D) &wmod LSHIFT LA(F) &kp LA(G)   &kp LA(H)       &kp LA(J)       &kp LA(K)       &kp LA(L)      &none
-        &none          &none          &bootloader     &studio_unlock  &kp LA(B)        &kp LA(N)       &kp LA(N1)      &kp LA(N2)      &kp LA(N3)     &kp LA(N4)
-                                      &none           &trans          &kp LA(TAB)      &kp LA(RET)     &none           &kp LA(SPACE)
+        &none          &none          &none           &none           &kp LA(T)        &kp LEFT        &kp DOWN        &kp UP          &kp RIGHT      &kp LA(P)
+        &kp LGUI       &kp LALT       &kp LCTRL       &kp LSHIFT      &kp LA(E)        &kp LA(H)       &kp LA(J)       &kp LA(K)       &kp LA(L)      &kp LA(SPACE)
+        &none          &none          &none           &none           &none            &kp LA(N1)      &kp LA(N2)      &kp LA(N3)      &kp LA(N4)     &kp LA(N)
+                                      &none           &trans          &none            &kp LA(RET)     &kp LA(D)       &kp LA(TAB)
       >;
     };
 
-    nav_layer {
-      display-name = "Nav";
+    num_layer {
+      display-name = "Num";
       bindings = <
-        &none          &none          &none           &none           &none            &kp PG_UP       &kp HOME        &kp UP          &kp END        &kp C_VOL_UP
-        &kp LGUI       &kp LALT       &kp LCTRL       &kp LSHIFT      &none            &kp PG_DN       &kp LEFT        &kp DOWN        &kp RIGHT      &kp C_VOL_DN
-        &none          &none          &none           &none           &none            &bt BT_SEL 0    &bt BT_SEL 1    &bt BT_SEL 2    &kp C_PP       &kp C_MUTE
-                                      &trans          &trans          &trans           &trans          &kp DEL         &trans
+        &none          &none          &none           &none           &none            &kp FSLH        &kp N7          &kp N8          &kp N9         &kp STAR
+        &kp LGUI       &kp LALT       &kp LCTRL       &kp LSHIFT      &none            &kp MINUS       &kp N4          &kp N5          &kp N6         &kp PLUS
+        &none          &none          &none           &none           &none            &kp EQUAL       &kp N1          &kp N2          &kp N3         &kp COMMA
+                                      &trans          &trans          &trans           &kp N0          &kp DEL         &kp DOT
       >;
     };
 
@@ -119,13 +111,13 @@
       >;
     };
 
-    num_layer {
-      display-name = "Num";
+    media_layer {
+      display-name = "Media";
       bindings = <
-        &kp FSLH       &kp N7         &kp N8          &kp N9          &kp STAR         &none           &none           &none           &none          &none
-        &kp MINUS      &kp N4         &kp N5          &kp N6          &kp PLUS         &none           &kp RSHIFT      &kp RCTRL       &kp RALT       &kp RGUI
-        &none          &kp N1         &kp N2          &kp N3          &none            &none           &none           &none           &none          &none
-                                      &kp DOT         &kp N0          &kp EQUAL        &trans          &trans          &trans
+        &bt BT_SEL 0   &bt BT_SEL 1   &bt BT_SEL 2    &none           &none            &none           &none           &none           &none          &none
+        &kp C_PREV     &kp C_VOL_DN   &kp C_VOL_UP    &kp C_NEXT      &kp C_PP         &none           &kp RSHIFT      &kp RCTRL       &kp RALT       &kp RGUI
+        &none          &none          &none           &kp C_MUTE      &none            &none           &none           &none           &none          &none
+                                      &trans          &trans          &trans           &trans          &trans          &trans
       >;
     };
   };

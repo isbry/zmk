@@ -33,84 +33,84 @@ layers:
   - /
   - ESC
   - {t: SPACE, h: WM}
-  - {t: TAB, h: Nav}
+  - {t: TAB, h: Num}
   - {t: RET, h: Sym}
-  - {t: BSPC, h: Num}
+  - {t: BSPC, h: Media}
   - {t: '-', s: _}
   WM:
-  - {t: close, h: ⌥Q}
-  - ''
-  - {t: split, h: ⌥E}
-  - ''
-  - {t: float, h: ⌥T}
-  - ''
-  - ''
-  - {t: inbox, h: ⌥I}
-  - ''
-  - {t: stack ←, h: ⌥P}
-  - ''
-  - {t: slack, h: ⇧ shot}
-  - {t: palette, h: ⌃ resize}
-  - {t: zoom, h: ⇧ swap/send}
-  - {t: keys, h: ⌥G}
-  - {t: focus ←, h: ⌥H}
-  - {t: focus ↓, h: ⌥J}
-  - {t: focus ↑, h: ⌥K}
-  - {t: focus →, h: ⌥L}
   - ''
   - ''
   - ''
-  - boot
-  - studio
-  - {t: browser, h: ⌥B}
-  - {t: stack →, h: ⌥N}
-  - {t: space 1, h: ⌥1}
-  - {t: space 2, h: ⌥2}
-  - {t: space 3, h: ⌥3}
-  - {t: space 4, h: ⌥4}
+  - ''
+  - {t: flotar, h: ⌥T}
+  - ←
+  - ↓
+  - ↑
+  - →
+  - {t: pila ↑, h: ⌥P}
+  - Cmd
+  - Alt
+  - {t: Ctrl, h: + hjkl tamaño}
+  - {t: Shift, h: + hjkl mover}
+  - {t: dividir, h: ⌥E}
+  - {t: foco ←, h: ⌥H}
+  - {t: foco ↓, h: ⌥J}
+  - {t: foco ↑, h: ⌥K}
+  - {t: foco →, h: ⌥L}
+  - {t: bsp/stack, h: ⌥Space}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: esc 1, h: ⌥1}
+  - {t: esc 2, h: ⌥2}
+  - {t: esc 3, h: ⌥3}
+  - {t: esc 4, h: ⌥4}
+  - {t: pila ↓, h: ⌥N}
   - ''
   - {type: held}
-  - {t: display, h: ⌥Tab}
+  - ''
   - {t: terminal, h: ⌥Ret}
-  - ''
-  - {t: bsp/stack, h: ⌥Space}
-  Nav:
-  - ''
-  - ''
+  - {t: paleta, h: ⌥D}
+  - {t: pantalla, h: ⌥Tab}
+  Num:
   - ''
   - ''
   - ''
-  - PgUp
-  - Home
-  - ↑
-  - End
-  - VOL UP
+  - ''
+  - ''
+  - /
+  - '7'
+  - '8'
+  - '9'
+  - '*'
   - Cmd
   - Alt
   - Ctrl
   - Shift
   - ''
-  - PgDn
-  - ←
-  - ↓
-  - →
-  - VOL DN
+  - '-'
+  - '4'
+  - '5'
+  - '6'
+  - +
   - ''
   - ''
   - ''
   - ''
   - ''
-  - {t: BT, h: '0'}
-  - {t: BT, h: '1'}
-  - {t: BT, h: '2'}
-  - PP
-  - MUTE
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '='
+  - '1'
+  - '2'
+  - '3'
+  - ','
+  - ''
+  - ''
   - {type: held}
-  - {t: ▽, type: trans}
+  - '0'
   - DEL
-  - {t: ▽, type: trans}
+  - .
   Sym:
   - '!'
   - '@'
@@ -148,40 +148,40 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Num:
-  - /
-  - '7'
-  - '8'
-  - '9'
-  - '*'
+  Media:
+  - BT 0
+  - BT 1
+  - BT 2
   - ''
   - ''
   - ''
   - ''
   - ''
-  - '-'
-  - '4'
-  - '5'
-  - '6'
-  - +
+  - ''
+  - ''
+  - ⏮
+  - 🔉
+  - 🔊
+  - ⏭
+  - ⏯
   - ''
   - Shift
   - Ctrl
   - Alt
   - Cmd
   - ''
-  - '1'
-  - '2'
-  - '3'
+  - ''
+  - ''
+  - 🔇
   - ''
   - ''
   - ''
   - ''
   - ''
   - ''
-  - .
-  - '0'
-  - '='
-  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
+  - ''
   - {type: held}
-  - {t: ▽, type: trans}
+  - ''
