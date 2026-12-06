@@ -1,191 +1,43 @@
 layout: {zmk_keyboard: corne, layout_name: foostan_corne_5col_layout}
 draw_config:
-  n_columns: 2
-  key_h: 60
-  key_w: 64
+  key_w: 96
+  key_h: 84
+  append_colon_to_layer_header: false
 layers:
-  Base:
-  - "Q"
-  - "W"
-  - "E"
-  - "R"
-  - "T"
-  - "Y"
-  - "U"
-  - "I"
-  - "O"
-  - "P"
-  - {t: "A", h: "⌘"}
-  - {t: "S", h: "⌥"}
-  - {t: "D", h: "⌃"}
-  - {t: "F", h: "⇧"}
-  - "G"
-  - "H"
-  - {t: "J", h: "⇧"}
-  - {t: "K", h: "⌃"}
-  - {t: "L", h: "⌥"}
-  - {t: ";", h: "⌘"}
-  - "Z"
-  - "X"
-  - "C"
-  - "V"
-  - "B"
-  - "N"
-  - "M"
-  - ","
-  - "."
-  - "/"
-  - "Esc"
-  - {t: "Space", h: "WM"}
-  - {t: "Tab", h: "Num"}
-  - {t: "Enter", h: "Sym"}
-  - {t: "Bksp", h: "Media"}
-  - {t: "-", s: "_"}
-  WM · hold Space:
-  - ""
-  - ""
-  - ""
-  - ""
-  - {t: "float", h: "⌥T"}
-  - "←"
-  - "↓"
-  - "↑"
-  - "→"
-  - {t: "stack ↑", h: "⌥P"}
-  - "⌘"
-  - "⌥"
-  - {t: "⌃", h: "resize"}
-  - {t: "⇧", h: "move"}
-  - {t: "split", h: "⌥E"}
-  - {t: "focus ←", h: "⌥H"}
-  - {t: "focus ↓", h: "⌥J"}
-  - {t: "focus ↑", h: "⌥K"}
-  - {t: "focus →", h: "⌥L"}
-  - {t: "layout", h: "⌥Space"}
-  - ""
-  - ""
-  - ""
-  - ""
-  - ""
-  - {t: "space 1", h: "⌥1"}
-  - {t: "space 2", h: "⌥2"}
-  - {t: "space 3", h: "⌥3"}
-  - {t: "space 4", h: "⌥4"}
-  - {t: "stack ↓", h: "⌥N"}
-  - ""
-  - {type: "held"}
-  - ""
-  - {t: "zoom", h: "⌥F"}
-  - {t: "terminal", h: "⌥Ret"}
-  - {t: "palette", h: "⌥D"}
-  Num · hold Tab:
-  - ""
-  - ""
-  - ""
-  - ""
-  - ""
-  - "/"
-  - "7"
-  - "8"
-  - "9"
-  - "*"
-  - "⌘"
-  - "⌥"
-  - "⌃"
-  - "⇧"
-  - ""
-  - "-"
-  - "4"
-  - "5"
-  - "6"
-  - "+"
-  - ""
-  - ""
-  - ""
-  - ""
-  - ""
-  - "="
-  - "1"
-  - "2"
-  - "3"
-  - ","
-  - ""
-  - ""
-  - {type: "held"}
-  - "0"
-  - "Del"
-  - "."
-  Sym · hold Enter:
-  - '!'
-  - '@'
-  - '['
-  - ']'
-  - '|'
-  - '&'
-  - '*'
-  - <
-  - '>'
-  - \
-  - '#'
-  - $
-  - (
-  - )
-  - '`'
-  - '='
-  - ⇧
-  - ⌃
-  - ⌥
-  - ⌘
-  - '%'
-  - ^
-  - '{'
-  - '}'
-  - '~'
-  - _
-  - ''
-  - +
-  - '"'
-  - ':'
-  - {t: ▽, type: trans}
-  - '-'
-  - ''''
-  - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  Media · hold Bksp:
-  - "BT 0"
-  - "BT 1"
-  - "BT 2"
-  - ""
-  - ""
-  - ""
-  - ""
-  - ""
-  - ""
-  - ""
-  - "Prev"
-  - "Vol −"
-  - "Vol +"
-  - "Next"
-  - "Play"
-  - ""
-  - "⇧"
-  - "⌃"
-  - "⌥"
-  - "⌘"
-  - ""
-  - ""
-  - ""
-  - "Mute"
-  - ""
-  - ""
-  - ""
-  - ""
-  - ""
-  - ""
-  - ""
-  - ""
-  - ""
-  - ""
-  - {type: "held"}
-  - ""
+  "↖ WM · hold Space    ↗ Sym · hold Enter    ↙ Num · hold Tab    ↘ Media · hold Bksp":
+  - {t: "Q", tr: "!", br: "BT0"}
+  - {t: "W", tr: "@", br: "BT1"}
+  - {t: "E", tr: "[", br: "BT2"}
+  - {t: "R", tr: "]"}
+  - {t: "T", tl: "float", tr: "|"}
+  - {t: "Y", tl: "←", tr: "&", bl: "/"}
+  - {t: "U", tl: "↓", tr: "*", bl: "7"}
+  - {t: "I", tl: "↑", tr: "<", bl: "8"}
+  - {t: "O", tl: "→", tr: ">", bl: "9"}
+  - {t: "P", tl: "stack↑", tr: "\\", bl: "*"}
+  - {t: "A", h: "⌘", tr: "#", br: "Prev"}
+  - {t: "S", h: "⌥", tr: "$", br: "Vol−"}
+  - {t: "D", h: "⌃", tr: "(", br: "Vol+"}
+  - {t: "F", h: "⇧", tr: ")", br: "Next"}
+  - {t: "G", tl: "split", tr: "`", br: "Play"}
+  - {t: "H", tl: "focus←", tr: "=", bl: "-"}
+  - {t: "J", h: "⇧", tl: "focus↓", bl: "4"}
+  - {t: "K", h: "⌃", tl: "focus↑", bl: "5"}
+  - {t: "L", h: "⌥", tl: "focus→", bl: "6"}
+  - {t: ";", h: "⌘", tl: "layout", bl: "+"}
+  - {t: "Z", tr: "%"}
+  - {t: "X", tr: "^"}
+  - {t: "C", tr: "{"}
+  - {t: "V", tr: "}", br: "Mute"}
+  - {t: "B", tr: "~"}
+  - {t: "N", tl: "desk 1", tr: "_", bl: "="}
+  - {t: "M", tl: "desk 2", bl: "1"}
+  - {t: ",", tl: "desk 3", tr: "+", bl: "2"}
+  - {t: ".", tl: "desk 4", tr: "\"", bl: "3"}
+  - {t: "/", tl: "stack↓", tr: ":", bl: ","}
+  - {t: "Esc"}
+  - {t: "Space", h: "WM", tr: "-"}
+  - {t: "Tab", h: "Num", tr: "'"}
+  - {t: "Enter", h: "Sym", tl: "zoom", bl: "0"}
+  - {t: "Bksp", h: "Media", tl: "term", bl: "Del"}
+  - {t: "-", tl: "palette", bl: "."}

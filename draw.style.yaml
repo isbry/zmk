@@ -1,0 +1,12 @@
+draw_config:
+  svg_extra_style: |
+    svg.keymap { background-color: #fbf1c7; }
+    rect.key { fill: #f2e5bc; stroke: #d5c4a1; }
+    text.tap { font-size: 18px; font-weight: 700; fill: #3c3836; }
+    text.hold { font-size: 11px; fill: #7c6f64; }
+    text.tl, text.tr, text.bl, text.br { font-size: 10.5px; font-weight: 600; }
+    text.tl { fill: #076678; }
+    text.tr { fill: #b57614; }
+    text.bl { fill: #79740e; }
+    text.br { fill: #8f3f71; }
+    text.label { font-size: 15px; fill: #3c3836; }
