@@ -10,3 +10,7 @@ draw_config:
     text.bl { fill: #79740e; }
     text.br { fill: #8f3f71; }
     text.label { font-size: 15px; fill: #3c3836; }
+    rect.wm { fill: #d5e3e3; stroke: #076678; stroke-width: 2; }
+    rect.sym { fill: #f5e1b0; stroke: #b57614; stroke-width: 2; }
+    rect.num { fill: #e3e6b8; stroke: #79740e; stroke-width: 2; }
+    rect.media { fill: #ecd5df; stroke: #8f3f71; stroke-width: 2; }

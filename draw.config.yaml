@@ -4,7 +4,7 @@ draw_config:
   key_h: 84
   append_colon_to_layer_header: false
 layers:
-  "↖ WM · hold Space    ↗ Sym · hold Enter    ↙ Num · hold Tab    ↘ Media · hold Bksp":
+  "Corne":
   - {t: "Q", tr: "!", br: "BT0"}
   - {t: "W", tr: "@", br: "BT1"}
   - {t: "E", tr: "[", br: "BT2"}
@@ -36,8 +36,8 @@ layers:
   - {t: ".", tl: "desk 4", tr: "\"", bl: "3"}
   - {t: "/", tl: "stack↓", tr: ":", bl: ","}
   - {t: "Esc"}
-  - {t: "Space", h: "WM", tr: "-"}
-  - {t: "Tab", h: "Num", tr: "'"}
-  - {t: "Enter", h: "Sym", tl: "zoom", bl: "0"}
-  - {t: "Bksp", h: "Media", tl: "term", bl: "Del"}
+  - {t: "Space", type: "wm", tl: "WM", tr: "-"}
+  - {t: "Tab", type: "num", tr: "'", bl: "Num"}
+  - {t: "Enter", type: "sym", tl: "zoom", tr: "Sym", bl: "0"}
+  - {t: "Bksp", type: "media", tl: "term", bl: "Del", br: "Media"}
   - {t: "-", tl: "palette", bl: "."}

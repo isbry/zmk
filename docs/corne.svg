@@ -134,9 +134,13 @@ text.tr { fill: #b57614; }
 text.bl { fill: #79740e; }
 text.br { fill: #8f3f71; }
 text.label { font-size: 15px; fill: #3c3836; }
+rect.wm { fill: #d5e3e3; stroke: #076678; stroke-width: 2; }
+rect.sym { fill: #f5e1b0; stroke: #b57614; stroke-width: 2; }
+rect.num { fill: #e3e6b8; stroke: #79740e; stroke-width: 2; }
+rect.media { fill: #ecd5df; stroke: #8f3f71; stroke-width: 2; }
 </style>
-<g transform="translate(30, 0)" class="layer-↖ WM · hold Space    ↗ Sym · hold Enter    ↙ Num · hold Tab    ↘ Media · hold Bksp">
-<text x="0" y="28" class="label" id="WM--hold-Space-----Sym--hold-Enter-----Num--hold-Tab-----Media--hold-Bksp">↖ WM · hold Space    ↗ Sym · hold Enter    ↙ Num · hold Tab    ↘ Media · hold Bksp</text>
+<g transform="translate(30, 0)" class="layer-Corne">
+<text x="0" y="28" class="label" id="Corne">Corne</text>
 <g transform="translate(0, 56)">
 <g transform="translate(42, 74)" class="key keypos-0">
 <rect rx="6" ry="6" x="-40" y="-40" width="80" height="80" class="key"/>
@@ -336,31 +340,31 @@ text.label { font-size: 15px; fill: #3c3836; }
 <rect rx="6" ry="6" x="-40" y="-40" width="80" height="80" class="key"/>
 <text x="0" y="0" class="key tap">Esc</text>
 </g>
-<g transform="translate(344, 320) rotate(15.0)" class="key keypos-31">
-<rect rx="6" ry="6" x="-40" y="-40" width="80" height="80" class="key"/>
-<text x="0" y="0" class="key tap">Space</text>
-<text x="0" y="38" class="key hold">WM</text>
-<text x="38" y="-38" class="key tr">-</text>
+<g transform="translate(344, 320) rotate(15.0)" class="key wm keypos-31">
+<rect rx="6" ry="6" x="-40" y="-40" width="80" height="80" class="key wm"/>
+<text x="0" y="0" class="key wm tap">Space</text>
+<text x="-38" y="-38" class="key wm tl">WM</text>
+<text x="38" y="-38" class="key wm tr">-</text>
 </g>
-<g transform="translate(443, 336) rotate(30.0)" class="key keypos-32">
-<rect rx="6" ry="6" x="-40" y="-61" width="80" height="122" class="key"/>
-<text x="0" y="0" class="key tap">Tab</text>
-<text x="0" y="59" class="key hold">Num</text>
-<text x="38" y="-59" class="key tr">&#x27;</text>
+<g transform="translate(443, 336) rotate(30.0)" class="key num keypos-32">
+<rect rx="6" ry="6" x="-40" y="-61" width="80" height="122" class="key num"/>
+<text x="0" y="0" class="key num tap">Tab</text>
+<text x="38" y="-59" class="key num tr">&#x27;</text>
+<text x="-38" y="59" class="key num bl">Num</text>
 </g>
-<g transform="translate(649, 336) rotate(-30.0)" class="key keypos-33">
-<rect rx="6" ry="6" x="-40" y="-61" width="80" height="122" class="key"/>
-<text x="0" y="0" class="key tap">Enter</text>
-<text x="0" y="59" class="key hold">Sym</text>
-<text x="-38" y="-59" class="key tl">zoom</text>
-<text x="-38" y="59" class="key bl">0</text>
+<g transform="translate(649, 336) rotate(-30.0)" class="key sym keypos-33">
+<rect rx="6" ry="6" x="-40" y="-61" width="80" height="122" class="key sym"/>
+<text x="0" y="0" class="key sym tap">Enter</text>
+<text x="-38" y="-59" class="key sym tl">zoom</text>
+<text x="38" y="-59" class="key sym tr">Sym</text>
+<text x="-38" y="59" class="key sym bl">0</text>
 </g>
-<g transform="translate(748, 320) rotate(-15.0)" class="key keypos-34">
-<rect rx="6" ry="6" x="-40" y="-40" width="80" height="80" class="key"/>
-<text x="0" y="0" class="key tap">Bksp</text>
-<text x="0" y="38" class="key hold">Media</text>
-<text x="-38" y="-38" class="key tl">term</text>
-<text x="-38" y="38" class="key bl">Del</text>
+<g transform="translate(748, 320) rotate(-15.0)" class="key media keypos-34">
+<rect rx="6" ry="6" x="-40" y="-40" width="80" height="80" class="key media"/>
+<text x="0" y="0" class="key media tap">Bksp</text>
+<text x="-38" y="-38" class="key media tl">term</text>
+<text x="-38" y="38" class="key media bl">Del</text>
+<text x="38" y="38" class="key media br">Media</text>
 </g>
 <g transform="translate(840, 307)" class="key keypos-35">
 <rect rx="6" ry="6" x="-40" y="-40" width="80" height="80" class="key"/>
