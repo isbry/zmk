@@ -8,7 +8,7 @@ layers:
   - {t: "Q", tr: "!", br: "BT0"}
   - {t: "W", tr: "@", br: "BT1"}
   - {t: "E", tr: "[", br: "BT2"}
-  - {t: "R", tr: "]"}
+  - {t: "R", tl: "rotate", tr: "]"}
   - {t: "T", tl: "float", tr: "|"}
   - {t: "Y", tl: "←", tr: "&", bl: "/"}
   - {t: "U", tl: "↓", tr: "*", bl: "7"}
@@ -26,10 +26,10 @@ layers:
   - {t: "L", h: "⌥", tl: "focus→", bl: "6"}
   - {t: ";", h: "⌘", tl: "layout", bl: "+"}
   - {t: "Z", tr: "%"}
-  - {t: "X", tr: "^"}
-  - {t: "C", tr: "{"}
+  - {t: "X", tl: "mirror↕", tr: "^"}
+  - {t: "C", tl: "mirror↔", tr: "{"}
   - {t: "V", tr: "}", br: "Mute"}
-  - {t: "B", tr: "~"}
+  - {t: "B", tl: "balance", tr: "~"}
   - {t: "N", tl: "desk 1", tr: "_", bl: "="}
   - {t: "M", tl: "desk 2", bl: "1"}
   - {t: ",", tl: "desk 3", tr: "+", bl: "2"}
