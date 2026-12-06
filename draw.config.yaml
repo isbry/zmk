@@ -71,9 +71,9 @@ layers:
   - ''
   - {type: held}
   - ''
+  - {t: zoom, h: ⌥F}
   - {t: terminal, h: ⌥Ret}
   - {t: paleta, h: ⌥D}
-  - {t: pantalla, h: ⌥Tab}
   Num:
   - ''
   - ''
