@@ -84,7 +84,7 @@
     wm_layer {
       display-name = "WM";
       bindings = <
-        &none          &none          &none           &kp LA(R)       &kp LA(T)        &kp LEFT        &kp DOWN        &kp UP          &kp RIGHT      &kp LA(P)
+        &none          &kp LA(W)      &none           &kp LA(R)       &kp LA(T)        &kp LEFT        &kp DOWN        &kp UP          &kp RIGHT      &kp LA(P)
         &kp LGUI       &kp LALT       &kp LCTRL       &kp LSHIFT      &kp LA(E)        &kp LA(H)       &kp LA(J)       &kp LA(K)       &kp LA(L)      &kp LA(SPACE)
         &none          &kp LA(X)      &kp LA(Y)       &none           &kp LA(N0)       &kp LA(N1)      &kp LA(N2)      &kp LA(N3)      &kp LA(N4)     &kp LA(N)
                                       &none           &trans          &none            &kp LA(F)       &kp LA(RET)     &kp LA(D)

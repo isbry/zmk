@@ -6,7 +6,7 @@ draw_config:
 layers:
   "Corne":
   - {t: "Q", tr: "!", br: "BT0"}
-  - {t: "W", tr: "@", br: "BT1"}
+  - {t: "W", tl: "windows", tr: "@", br: "BT1"}
   - {t: "E", tr: "[", br: "BT2"}
   - {t: "R", tl: "rotate", tr: "]"}
   - {t: "T", tl: "float", tr: "|"}
